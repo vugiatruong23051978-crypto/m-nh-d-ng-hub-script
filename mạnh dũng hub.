@@ -1,5 +1,4 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/hdanhhub/hdanhhub/refs/heads/main/fixlagbyhdanh.lua"))()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/AnhDangNhoEm/TuanAnhIOS/refs/heads/main/koby"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/vugiatruong23051978-crypto/m-nh-d-ng-hub-
 
 -- ==========================================
 -- SERVICES
@@ -64,7 +63,7 @@ local Root = HumanoidRootPart
 -- ==========================================
 -- LOAD UI LIBRARY (mạnh dũng Hub)
 -- ==========================================
-Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/hdanhhub/UI/refs/heads/main/ui_BananaHub_final.lua"))()
+Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/vugiatruong23051978-crypto/m-nh-d-ng-hub-
 
 Window = Library:CreateWindow({
     Title = "mạnh dũng Hub",
